@@ -88,6 +88,7 @@ const server = createServer(async (req, res) => {
     }
     }
 )
-server.listen(3002 , ()=>{
-    console.log("server is listening on port 3002")
+const PORT = process.env.PORT || 3002 ;
+server.listen(PORT , ()=>{
+    console.log(`server is listening on port ${PORT}`)
 })
